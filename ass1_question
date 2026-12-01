@@ -1,0 +1,4 @@
+Tasks To Be Performed:
+1. Create 2 resource groups rg-1 and rg-2
+2. Add storage account to rg-1
+3. Move storage account from rg-1 to rg-2
