@@ -1,0 +1,5 @@
+Tasks To Be Performed:
+1. Create 3 storage accounts with “Team” tags: team1, team2 and team3
+respectively
+2. Create one more storage account for team2
+3. List all resources for team2 using tags
