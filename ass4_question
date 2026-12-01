@@ -1,0 +1,5 @@
+Tasks To Be Performed:
+1. Create a Storage account, and upload some files in Blob storage
+2. Create a CDN profile
+3. Create an endpoint and connect to the Azure Blob to access the files
+uploaded
